@@ -1,0 +1,22 @@
+{
+    "technology": "Tech Talker",
+    "health": "Wellness Advocate",
+    "science": "Science Enthusiast",
+    "business": "Business Strategist",
+    "education": "Lifelong Learner",
+    "travel": "World Explorer",
+    "food": "Culinary Critic",
+    "fashion": "Style Setter",
+    "sports": "Sports Fanatic",
+    "entertainment": "Entertainment Guru",
+    "gaming": "Gaming Aficionado",
+    "music": "Music Aficionado",
+    "art": "Art Connoisseur",
+    "history": "History Buff",
+    "politics": "Political Junkie",
+    "environment": "Eco Advocate",
+    "automotive": "Auto Enthusiast",
+    "home_improvement": "DIY Expert",
+    "personal_finance": "Finance Navigator",
+    "books": "Bookworm"
+}
